@@ -9,7 +9,7 @@ export default function Header(props: Props) {
     const { currentPage } = props;
 
     return (
-        <header className="flex flex-row w-screen justify-center text-zinc-500 gap-2 py-10 pt-8">
+        <header className="flex flex-row w-full justify-center text-zinc-500 gap-2 py-10 pt-8">
             <Button variant={currentPage == "about" ? "outline": "ghost"} asChild>
                 <Link href="/about">About Me</Link>
             </Button>
