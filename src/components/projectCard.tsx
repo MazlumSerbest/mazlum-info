@@ -11,7 +11,7 @@ export default function ProjectCard(props: Props) {
     const { position, title, description, image } = props;
 
     return (
-            <div className="grid md:grid-cols-2 grid-cols-1 items-center gap-8">
+            <div className="grid md:grid-cols-2 grid-cols-1 place-items-center items-center gap-8">
                 <div className="flex flex-col p-2">
                     <h6 className="text-base font-semibold text-zinc-700">{title}</h6>
                     <p className="text-sm font-light text-zinc-400">{description}</p>
