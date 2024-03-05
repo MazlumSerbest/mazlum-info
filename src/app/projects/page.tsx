@@ -18,13 +18,13 @@ export default function Projects() {
                 description="Praesent ac diam id erat imperdiet ultricies. Duis posuere sapien eu nisi tempus imperdiet. Morbi scelerisque urna nibh, in molestie dui cursus imperdiet."
                 image="/images/nfr.png"
             />
-            <Separator />
+            {/* <Separator />
             <ProjectCard
                 position="left"
                 title="Serrtekst Website"
                 description="Duis eget viverra nulla, at volutpat urna. Quisque at ullamcorper felis, sed euismod eros."
                 image="/images/nfr.png"
-            />
+            /> */}
         </main>
     );
 }
