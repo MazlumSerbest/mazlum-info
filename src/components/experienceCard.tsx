@@ -21,7 +21,7 @@ export default function ExperienceCard(props: Props) {
     return (
         <Card>
             <CardHeader>
-                <CardTitle className="text-base">
+                <CardTitle className="text-base text-zinc-700">
                     {company}
                     <span className="font-semibold tracking-tighter text-sm text-muted-foreground ml-2">
                         {date}
@@ -37,7 +37,7 @@ export default function ExperienceCard(props: Props) {
                 {descriptionList.map((desc, index) => (
                     <div key={index} className="flex flex-row gap-2">
                         <span className="h-1.5 w-1.5 translate-y-1.5 rounded-full bg-green-300" />
-                        <p className="flex-1 text-sm">{desc}</p>
+                        <p className="flex-1 text-sm  text-zinc-800">{desc}</p>
                     </div>
                 ))}
             </CardContent>

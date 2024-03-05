@@ -1,39 +1,30 @@
+import ProjectCard from "@/components/projectCard";
+import { Separator } from "@/components/ui/separator";
+
 export default function Projects() {
     return (
-        <main className="flex-1 flex flex-col place-items-center max-w-[600px] gap-4">
-            <h6 className="text-lg">My latest projects</h6>
-            <div className="flex flex-col gap-4">
-                <div className="flex flex-col gap-2">
-                    <h6 className="text-sm">Project 1</h6>
-                    <p className="text-sm">
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-                        sed do eiusmod tempor incididunt ut labore et dolore
-                        magna aliqua. Ut enim ad minim veniam, quis nostrud
-                        exercitation ullamco laboris nisi ut aliquip ex ea
-                        commodo consequat.
-                    </p>
-                </div>
-                <div className="flex flex-col gap-2">
-                    <h6 className="text-sm">Project 2</h6>
-                    <p className="text-sm">
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-                        sed do eiusmod tempor incididunt ut labore et dolore
-                        magna aliqua. Ut enim ad minim veniam, quis nostrud
-                        exercitation ullamco laboris nisi ut aliquip ex ea
-                        commodo consequat.
-                    </p>
-                </div>
-                <div className="flex flex-col gap-2">
-                    <h6 className="text-sm">Project 3</h6>
-                    <p className="text-sm">
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-                        sed do eiusmod tempor incididunt ut labore et dolore
-                        magna aliqua. Ut enim ad minim veniam, quis nostrud
-                        exercitation ullamco laboris nisi ut aliquip ex ea
-                        commodo consequat.
-                    </p>
-                </div>
-            </div>
+        <main className="flex-1 flex flex-col place-items-center max-w-[600px] gap-6">
+            {/* <h4 className="text-lg font-semibold text-zinc-700">My latest projects</h4> */}
+            <ProjectCard
+                position="left"
+                title="NFR Appliance Track"
+                description="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus sagittis lorem ac pulvinar lacinia. In tristique nec quam ornare aliquet. Duis eget viverra nulla, at volutpat urna. Quisque at ullamcorper felis, sed euismod eros. Praesent ac diam id erat imperdiet ultricies. Duis posuere sapien eu nisi tempus imperdiet. Morbi scelerisque urna nibh, in molestie dui cursus imperdiet."
+                image="/images/nfr.png"
+            />
+            <Separator />
+            <ProjectCard
+                position="right"
+                title="Acronis Dealer Panel"
+                description="Lorem ipsum "
+                image="/images/nfr.png"
+            />
+            <Separator />
+            <ProjectCard
+                position="left"
+                title="Serrtekst Website"
+                description="Lorem ipsum "
+                image="/images/nfr.png"
+            />
         </main>
     );
 }
