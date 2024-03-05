@@ -26,7 +26,7 @@ export default function Home() {
                                 width={128}
                                 height={128}
                                 alt="Mazlum Serbest"
-                                className="m-auto mb-3 rounded-full shadow border border-zinc-500/40"
+                                className="m-auto mb-3 rounded-full shadow border border-zinc-500/40 bg-zinc-100"
                             />
                             Mazlum Serbest
                         </CardTitle>
