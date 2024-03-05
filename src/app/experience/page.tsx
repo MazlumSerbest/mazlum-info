@@ -1,140 +1,46 @@
-import Footer from "@/components/footer";
-import Header from "@/components/header";
-import {
-    Card,
-    CardContent,
-    CardDescription,
-    CardHeader,
-    CardTitle,
-} from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
-import { SewingPinIcon } from "@radix-ui/react-icons";
+import ExperienceCard from "@/components/experienceCard";
 
 export default function Experience() {
     return (
-        <div className="flex flex-col min-h-screen place-items-center gap-4 px-4">
-            <Header currentPage="experience" />
-            <main className="flex-1 flex flex-col place-items-center max-w-[600px] gap-4">
-                <Card>
-                    <CardHeader>
-                        <CardTitle className="text-base">
-                            Corm IT{" "}
-                            <span className="font-semibold tracking-tighter text-sm text-muted-foreground">
-                                NOV 2020 -
-                            </span>
-                        </CardTitle>
-                        <CardDescription>
-                            Senior Software Developer
-                        </CardDescription>
-                        <CardDescription className="flex flex-row items-center text-xs gap-1">
-                            <SewingPinIcon className="w-3 h-3" />
-                            Istanbul
-                        </CardDescription>
-                    </CardHeader>
-                    <CardContent className="flex flex-col gap-2">
-                        <div className="flex flex-row gap-2">
-                            <span className="h-1.5 w-1.5 translate-y-1.5 rounded-full bg-green-300" />
-                            <p className="flex-1 text-sm">
-                                Lorem ipsum dolor sit amet, consectetur
-                                adipiscing elit, sed do eiusmod tempor
-                                incididunt ut labore et dolore magna aliqua. Ut
-                                enim ad minim veniam, quis nostrud exercitation
-                                ullamco laboris nisi ut aliquip ex ea commodo
-                                consequat.
-                            </p>
-                        </div>
-                        <div className="flex flex-row gap-2">
-                            <span className="h-1.5 w-1.5 translate-y-1.5 rounded-full bg-green-300" />
-                            <p className="flex-1 text-sm">
-                                Duis aute irure dolor in reprehenderit in
-                                voluptate velit esse cillum dolore eu fugiat
-                                nulla pariatur. Excepteur sint occaecat
-                                cupidatat non proident, sunt in culpa qui
-                                officia deserunt mollit anim id est laborum.
-                            </p>
-                        </div>
-                    </CardContent>
-                </Card>
-                <Separator />
-                <Card>
-                    <CardHeader>
-                        <CardTitle className="text-base">
-                            DCube IT{" "}
-                            <span className="font-semibold tracking-tighter text-sm text-muted-foreground">
-                                OCT 2019 - NOV 2020
-                            </span>
-                        </CardTitle>
-                        <CardDescription>Software Developer</CardDescription>
-                        <CardDescription className="flex flex-row items-center text-xs gap-1">
-                            <SewingPinIcon className="w-3 h-3" />
-                            Izmir
-                        </CardDescription>
-                    </CardHeader>
-                    <CardContent className="flex flex-col gap-2">
-                        <div className="flex flex-row gap-2">
-                            <span className="h-1.5 w-1.5 translate-y-1.5 rounded-full bg-green-300" />
-                            <p className="flex-1 text-sm">
-                                Lorem ipsum dolor sit amet, consectetur
-                                adipiscing elit, sed do eiusmod tempor
-                                incididunt ut labore et dolore magna aliqua. Ut
-                                enim ad minim veniam, quis nostrud exercitation
-                                ullamco laboris nisi ut aliquip ex ea commodo
-                                consequat.
-                            </p>
-                        </div>
-                        <div className="flex flex-row gap-2">
-                            <span className="h-1.5 w-1.5 translate-y-1.5 rounded-full bg-green-300" />
-                            <p className="flex-1 text-sm">
-                                Duis aute irure dolor in reprehenderit in
-                                voluptate velit esse cillum dolore eu fugiat
-                                nulla pariatur. Excepteur sint occaecat
-                                cupidatat non proident, sunt in culpa qui
-                                officia deserunt mollit anim id est laborum.
-                            </p>
-                        </div>
-                    </CardContent>
-                </Card>
-                <Separator />
-                <Card>
-                    <CardHeader>
-                        <CardTitle className="text-base">
-                            Corm IT{" "}
-                            <span className="font-semibold tracking-tighter text-sm text-muted-foreground">
-                                JUN 2015 - DEC 2017
-                            </span>
-                        </CardTitle>
-                        <CardDescription>Software Developer</CardDescription>
-                        <CardDescription className="flex flex-row items-center text-xs gap-1">
-                            <SewingPinIcon className="w-3 h-3" />
-                            Istanbul
-                        </CardDescription>
-                    </CardHeader>
-                    <CardContent className="flex flex-col gap-2">
-                        <div className="flex flex-row gap-2">
-                            <span className="h-1.5 w-1.5 translate-y-1.5 rounded-full bg-green-300" />
-                            <p className="flex-1 text-sm">
-                                Lorem ipsum dolor sit amet, consectetur
-                                adipiscing elit, sed do eiusmod tempor
-                                incididunt ut labore et dolore magna aliqua. Ut
-                                enim ad minim veniam, quis nostrud exercitation
-                                ullamco laboris nisi ut aliquip ex ea commodo
-                                consequat.
-                            </p>
-                        </div>
-                        <div className="flex flex-row gap-2">
-                            <span className="h-1.5 w-1.5 translate-y-1.5 rounded-full bg-green-300" />
-                            <p className="flex-1 text-sm">
-                                Duis aute irure dolor in reprehenderit in
-                                voluptate velit esse cillum dolore eu fugiat
-                                nulla pariatur. Excepteur sint occaecat
-                                cupidatat non proident, sunt in culpa qui
-                                officia deserunt mollit anim id est laborum.
-                            </p>
-                        </div>
-                    </CardContent>
-                </Card>
-            </main>
-            <Footer />
-        </div>
+        <main className="flex-1 flex flex-col place-items-center max-w-[600px] gap-4">
+            <ExperienceCard
+                company="Corm IT"
+                date="NOV 2020 - AUG 2023"
+                title="Senior Software Developer"
+                city="Istanbul, Turkey"
+                descriptionList={[
+                    "I had the responsibility of developing and designing the database for a Learning Management System used to train employees. This system was built using RazorASP.NET Core and SQLite.",
+                    "I also contributed to the development of a WCF service that facilitated the integration between an Enterprise Resource Planning application and the E-Commerce infrastructure. This service ensured smooth communication of product, order, and customer data by using the application's API.",
+                    "I was involved in developing and fixing issues in the widely used Enterprise Resource Planning software that our clients relied on.",
+                    "I participated in the redevelopment of the sales module within the Enterprise Resource Planning software.",
+                ]}
+            />
+            <Separator />
+            <ExperienceCard
+                company="DCube IT"
+                date="OCT 2019 - NOV 2020"
+                title="Software Developer"
+                city="Izmir, Turkey"
+                descriptionList={[
+                    "I designed and developed a vendor panel that allows companies' customers to purchase and sell Acronis backup plans. The panel was created using ReactJS, and the database was designed using the Sequelize library.",
+                    "Additionally, I worked on developing Content Management Systems and websites using PHP Laravel.",
+                ]}
+            />
+            <Separator />
+            <ExperienceCard
+                company="Corm IT"
+                date="JUN 2015 - DEC 2017"
+                title="Software Developer"
+                city="Istanbul, Turkey"
+                descriptionList={[
+                    "I took part in designing and managing the SQL database for a cloud-based Enterprise Resource Planning software solution.",
+                    "Additionally, I was responsible for designing and developing user interface pages for the same cloud-based Enterprise Resource Planning software.",
+                    "I also developed a cloud-based Point of Sale System for our customers stores, including the integration of the system with Verifone devices using web sockets.",
+                    "Furthermore, I contributed to the development and bug fixing of a specialized JavaScript library that was created for internal projects.",
+                    "In addition to the above, I have designed and developed websites for various companies using JavaScript, HTML, and CSS.",
+                ]}
+            />
+        </main>
     );
 }
