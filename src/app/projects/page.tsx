@@ -8,21 +8,21 @@ export default function Projects() {
             <ProjectCard
                 position="left"
                 title="NFR Appliance Track"
-                description="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus sagittis lorem ac pulvinar lacinia. In tristique nec quam ornare aliquet. Duis eget viverra nulla, at volutpat urna. Quisque at ullamcorper felis, sed euismod eros. Praesent ac diam id erat imperdiet ultricies. Duis posuere sapien eu nisi tempus imperdiet. Morbi scelerisque urna nibh, in molestie dui cursus imperdiet."
+                description="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus sagittis lorem ac pulvinar lacinia. In tristique nec quam ornare aliquet."
                 image="/images/nfr.png"
             />
             <Separator />
             <ProjectCard
                 position="right"
                 title="Acronis Dealer Panel"
-                description="Lorem ipsum "
+                description="Praesent ac diam id erat imperdiet ultricies. Duis posuere sapien eu nisi tempus imperdiet. Morbi scelerisque urna nibh, in molestie dui cursus imperdiet."
                 image="/images/nfr.png"
             />
             <Separator />
             <ProjectCard
                 position="left"
                 title="Serrtekst Website"
-                description="Lorem ipsum "
+                description="Duis eget viverra nulla, at volutpat urna. Quisque at ullamcorper felis, sed euismod eros."
                 image="/images/nfr.png"
             />
         </main>
