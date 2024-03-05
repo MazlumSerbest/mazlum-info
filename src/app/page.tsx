@@ -18,9 +18,9 @@ import Image from "next/image";
 export default function Home() {
     return (
             <main className="flex-1 flex flex-col place-items-center max-w-[600px] gap-10">
-                <Card className="px-8">
+                <Card className="px-4 sm:px-8">
                     <CardHeader className="place-items-center">
-                        <CardTitle className="text-xl text-center">
+                        <CardTitle className="text-xl text-center text-zinc-700">
                             <Image
                                 src="/profile.jpg"
                                 width={128}
@@ -87,7 +87,7 @@ export default function Home() {
                     </CardContent>
                 </Card>
 
-                <p className="text-sm text-zinc-500 text-justify indent-4">
+                <p className="text-sm text-zinc-700 text-justify indent-4">
                     Hey, I have gained more than 5 years of experience working
                     in small IT companies in Turkey. During this time, my main
                     focus has been on using JavaScript, SQL, and C# languages. I
