@@ -9,14 +9,14 @@ export default function Projects() {
                 position="left"
                 title="NFR Appliance Track"
                 description="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus sagittis lorem ac pulvinar lacinia. In tristique nec quam ornare aliquet."
-                image="/images/nfr.png"
+                image="/images/projects/nfr.png"
             />
             <Separator />
             <ProjectCard
                 position="right"
-                title="Acronis Dealer Panel"
+                title="DCube Acronis Dealer Panel"
                 description="Praesent ac diam id erat imperdiet ultricies. Duis posuere sapien eu nisi tempus imperdiet. Morbi scelerisque urna nibh, in molestie dui cursus imperdiet."
-                image="/images/nfr.png"
+                image="/images/projects/dcube.png"
             />
             {/* <Separator />
             <ProjectCard
