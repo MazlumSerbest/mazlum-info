@@ -13,6 +13,7 @@ export default function Footer() {
         });
 
         if (clickCount % 5 == 0) {
+            clickCount = 0;
             router.push("https://www.youtube.com/watch?v=izGwDsrQ1eQ");
         }
     };
