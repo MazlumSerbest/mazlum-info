@@ -14,7 +14,7 @@ export default function Projects() {
             <Separator />
             <ProjectCard
                 position="right"
-                title="DCube Acronis Dealer Panel"
+                title="DCube Acronis Dealer Panel (Still on Development)"
                 description="Praesent ac diam id erat imperdiet ultricies. Duis posuere sapien eu nisi tempus imperdiet. Morbi scelerisque urna nibh, in molestie dui cursus imperdiet."
                 image="/images/projects/dcube.png"
             />

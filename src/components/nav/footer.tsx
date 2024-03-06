@@ -1,7 +1,21 @@
+"use client"
+import { useRouter } from "next/navigation";
+
 export default function Footer() {
+    const router = useRouter();
+    let clickCount = 0;
+  
+    const handleClick = () => {
+      clickCount++;
+  
+      if (clickCount % 5 == 0) {
+        router.push("https://www.youtube.com/watch?v=izGwDsrQ1eQ");
+      }
+    };
+
     return (
         <footer className="flex justify-center text-zinc-500 text-xs p-3">
-            <span>2024 © Mazlum Serbest</span>
+            <span onClick={handleClick}>2024 © Mazlum Serbest</span>
         </footer>
     );
 }
