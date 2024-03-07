@@ -22,7 +22,7 @@ export default function Home() {
                 <CardHeader className="place-items-center">
                     <CardTitle className="text-xl text-center text-zinc-700">
                         <Image
-                            src="/images/profile.jpg"
+                            src="/images/profile-2.jpg"
                             width={128}
                             height={128}
                             alt="Mazlum Serbest"
@@ -89,7 +89,7 @@ export default function Home() {
                 </CardContent>
             </Card>
 
-            <p className="text-sm text-zinc-700 text-justify indent-4">
+            {/* <p className="text-sm text-zinc-700 text-justify indent-4">
                 Donec ut elit sem. Donec a dolor sem. Nunc at erat sagittis
                 lorem gravida blandit nec a diam. Vestibulum ante ipsum primis
                 in faucibus orci luctus et ultrices posuere cubilia curae; Duis
@@ -104,7 +104,7 @@ export default function Home() {
                 eget cursus at, eleifend sit amet dolor. Maecenas efficitur ante
                 at semper ornare. Aenean nisi orci, blandit non purus vitae,
                 tempor vehicula diam.
-            </p>
+            </p> */}
         </main>
     );
 }
