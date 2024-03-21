@@ -20,7 +20,7 @@ export default function Footer() {
 
     return (
         <footer className="flex justify-center text-zinc-500 text-xs p-3 select-none">
-            <span onClick={handleClick}>2024 © Mazlum Serbest</span>
+            <span onClick={handleClick}>{new Date().getFullYear()} © Mazlum Serbest</span>
         </footer>
     );
 }
