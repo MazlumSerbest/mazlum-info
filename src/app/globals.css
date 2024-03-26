@@ -73,4 +73,22 @@
     body {
         @apply bg-background text-foreground;
     }
+
+    ::-webkit-scrollbar {
+        width: 8px;
+    }
+    
+    ::-webkit-scrollbar-track {
+        /* background: rgb(240 249 255); */
+    }
+    
+    ::-webkit-scrollbar-thumb {
+        background: rgb(187 247 208);
+        border-radius: 8px;
+    }
+    
+    ::-webkit-scrollbar-thumb:hover {
+        background: rgb(134 239 172);
+    }
+    
 }
