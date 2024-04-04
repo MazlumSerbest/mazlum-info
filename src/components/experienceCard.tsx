@@ -52,7 +52,7 @@ export default function ExperienceCard({
             <CardFooter>
                 <div className="flex flex-wrap gap-2">
                     {technologies.map((tech, index) => (
-                        <Badge key={index} variant="outline" className="font-light text-zinc-700">
+                        <Badge key={index} variant="outline" className="text-zinc-700">
                             {tech}
                         </Badge>
                     ))}
