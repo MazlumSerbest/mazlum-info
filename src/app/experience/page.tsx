@@ -15,6 +15,18 @@ export default function Experience() {
                     "I was involved in developing and fixing issues in the widely used Enterprise Resource Planning software that our clients relied on.",
                     "I participated in the redevelopment of the sales module within the Enterprise Resource Planning software.",
                 ]}
+                technologies={[
+                    "JavaScript",
+                    "HTML",
+                    "CSS",
+                    "C#",
+                    "ASP.NET Core",
+                    "WCF",
+                    "Razor Pages",
+                    "SQLite",
+                    "Microsoft SQL",
+                    "Bootstrap 5",
+                ]}
             />
             <Separator />
             <ExperienceCard
@@ -25,6 +37,18 @@ export default function Experience() {
                 descriptionList={[
                     "I designed and developed a vendor panel that allows companies' customers to purchase and sell Acronis backup plans. The panel was created using ReactJS, and the database was designed using the Sequelize library.",
                     "Additionally, I worked on developing Content Management Systems and websites using PHP Laravel.",
+                ]}
+                technologies={[
+                    "JavaScript",
+                    "HTML",
+                    "CSS",
+                    "React",
+                    "Node.js",
+                    "Bootstrap 4",
+                    "PHP",
+                    "Laravel",
+                    "MySQL",
+                    "Sequelize",
                 ]}
             />
             <Separator />
@@ -39,6 +63,14 @@ export default function Experience() {
                     "I also developed a cloud-based Point of Sale System for our customers stores, including the integration of the system with Verifone devices using web sockets.",
                     "Furthermore, I contributed to the development and bug fixing of a specialized JavaScript library that was created for internal projects.",
                     "In addition to the above, I have designed and developed websites for various companies using JavaScript, HTML, and CSS.",
+                ]}
+                technologies={[
+                    "JavaScript",
+                    "HTML",
+                    "CSS",
+                    "C#",
+                    "WCF",
+                    "Microsoft SQL",
                 ]}
             />
         </main>

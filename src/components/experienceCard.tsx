@@ -2,9 +2,11 @@ import {
     Card,
     CardContent,
     CardDescription,
+    CardFooter,
     CardHeader,
     CardTitle,
 } from "@/components/ui/card";
+import { Badge } from "./ui/badge";
 import { SewingPinIcon } from "@radix-ui/react-icons";
 
 type Props = {
@@ -13,11 +15,17 @@ type Props = {
     title: string;
     city: string;
     descriptionList: string[];
+    technologies: string[];
 };
 
-export default function ExperienceCard(props: Props) {
-    const { company, date, title, city, descriptionList } = props;
-
+export default function ExperienceCard({
+    company,
+    date,
+    title,
+    city,
+    descriptionList = [],
+    technologies = [],
+}: Props) {
     return (
         <Card>
             <CardHeader>
@@ -41,6 +49,15 @@ export default function ExperienceCard(props: Props) {
                     </div>
                 ))}
             </CardContent>
+            <CardFooter>
+                <div className="flex flex-wrap gap-2">
+                    {technologies.map((tech, index) => (
+                        <Badge key={index} variant="outline" className="font-light text-zinc-700">
+                            {tech}
+                        </Badge>
+                    ))}
+                </div>
+            </CardFooter>
         </Card>
     );
 }

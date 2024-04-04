@@ -10,7 +10,7 @@ export default function Projects() {
 
     return (
         <main className="flex-1 flex flex-col place-items-center max-w-[600px] gap-6">
-            <LightBox 
+            <LightBox
                 open={open}
                 index={index}
                 setOpen={setOpen}
@@ -37,11 +37,20 @@ export default function Projects() {
                     },
                 ]}
             />
-            
+
             <ProjectCard
                 position="left"
                 title="NFR Appliance Track"
                 description="The customized management panel used by NFR Information and Security company for appliance and license tracking."
+                technologies={[
+                    "Typescript",
+                    "React",
+                    "Node.js",
+                    "Next.js",
+                    "Postgres",
+                    "Prisma",
+                    "TailwindCSS",
+                ]}
                 image="/images/projects/nfr.png"
                 onClick={() => {
                     setIndex(0);
@@ -53,7 +62,16 @@ export default function Projects() {
                 position="right"
                 title="DBackup Acronis Dealer Panel"
                 description="The dealer management panel created for DCube Information company using the Acronis Cloud backup system’s API. (On Development Stage)"
-                // description="Praesent ac diam id erat imperdiet ultricies. Duis posuere sapien eu nisi tempus imperdiet. Morbi scelerisque urna nibh, in molestie dui cursus imperdiet."
+                technologies={[
+                    "Typescript",
+                    "React",
+                    "Node.js",
+                    "Next.js",
+                    // "Postgres",
+                    "Prisma",
+                    "TailwindCSS",
+                    "Radix UI",
+                ]}
                 image="/images/projects/dbackup.png"
                 onClick={() => {
                     setIndex(2);
