@@ -35,6 +35,21 @@ export default function Projects() {
                         alt: "DBackup Dealer Panel",
                         description: "DBackup Acronis Dealer Panel",
                     },
+                    {
+                        src: "/images/projects/esb.png",
+                        alt: "EgeSiber File and Password Manager",
+                        description: "EgeSiber File and Password Manager",
+                    },
+                    {
+                        src: "/images/projects/esb2.png",
+                        alt: "EgeSiber File and Password Manager",
+                        description: "EgeSiber File and Password Manager",
+                    },
+                    {
+                        src: "/images/projects/esb3.png",
+                        alt: "EgeSiber File and Password Manager",
+                        description: "EgeSiber File and Password Manager",
+                    },
                 ]}
             />
 
@@ -75,6 +90,27 @@ export default function Projects() {
                 image="/images/projects/dbackup.png"
                 onClick={() => {
                     setIndex(2);
+                    setOpen(true);
+                }}
+            />
+            <Separator />
+            <ProjectCard
+                position="left"
+                title="EgeSiber File and Password Manager"
+                description="This panel is designed for EgeSiber Information Company to securely store and view client VPN configuration files and passwords."
+                technologies={[
+                    "Typescript",
+                    "React",
+                    "Node.js",
+                    "Next.js",
+                    "Postgres",
+                    "Prisma",
+                    "TailwindCSS",
+                    "Radix UI",
+                ]}
+                image="/images/projects/esb.png"
+                onClick={() => {
+                    setIndex(4);
                     setOpen(true);
                 }}
             />
