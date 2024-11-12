@@ -36,6 +36,21 @@ export default function Projects() {
                         description: "DBackup Acronis Dealer Panel",
                     },
                     {
+                        src: "/images/projects/dbackup3.png",
+                        alt: "DBackup Dealer Panel",
+                        description: "DBackup Acronis Dealer Panel",
+                    },
+                    {
+                        src: "/images/projects/dbackup4.png",
+                        alt: "DBackup Dealer Panel",
+                        description: "DBackup Acronis Dealer Panel",
+                    },
+                    {
+                        src: "/images/projects/dbackup5.png",
+                        alt: "DBackup Dealer Panel",
+                        description: "DBackup Acronis Dealer Panel",
+                    },
+                    {
                         src: "/images/projects/esb.png",
                         alt: "EgeSiber File and Password Manager",
                         description: "EgeSiber File and Password Manager",
@@ -65,6 +80,7 @@ export default function Projects() {
                     "Postgres",
                     "Prisma",
                     "TailwindCSS",
+                    "NextUI",
                 ]}
                 image="/images/projects/nfr.png"
                 onClick={() => {
@@ -76,16 +92,17 @@ export default function Projects() {
             <ProjectCard
                 position="right"
                 title="DBackup Acronis Dealer Panel"
-                description="The dealer management panel created for DCube Information company using the Acronis Cloud backup system’s API. (On Development Stage)"
+                description="The dealer management panel created for DCube Information company using the Acronis Cyber Protection Cloud's ManagementAPI. (On Development Stage)"
                 technologies={[
                     "Typescript",
                     "React",
                     "Node.js",
                     "Next.js",
-                    // "Postgres",
+                    "Postgres",
                     "Prisma",
                     "TailwindCSS",
-                    "Radix UI",
+                    "Shadcn UI",
+                    "Python"
                 ]}
                 image="/images/projects/dbackup.png"
                 onClick={() => {
@@ -106,11 +123,11 @@ export default function Projects() {
                     "Postgres",
                     "Prisma",
                     "TailwindCSS",
-                    "Radix UI",
+                    "Shadcn UI",
                 ]}
                 image="/images/projects/esb.png"
                 onClick={() => {
-                    setIndex(4);
+                    setIndex(7);
                     setOpen(true);
                 }}
             />
