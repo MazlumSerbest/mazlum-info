@@ -12,8 +12,8 @@ export default function Projects() {
         <main className="flex-1 flex flex-col place-items-center max-w-[600px] gap-6">
             <LightBox
                 open={open}
-                index={index}
                 setOpen={setOpen}
+                index={index}
                 slides={[
                     {
                         src: "/images/projects/nfr.png",
@@ -88,7 +88,9 @@ export default function Projects() {
                     setOpen(true);
                 }}
             />
+
             <Separator />
+
             <ProjectCard
                 position="right"
                 title="DBackup Acronis Dealer Panel"
@@ -102,7 +104,7 @@ export default function Projects() {
                     "Prisma",
                     "TailwindCSS",
                     "Shadcn UI",
-                    "Python"
+                    "Python",
                 ]}
                 image="/images/projects/dbackup.png"
                 onClick={() => {
@@ -110,7 +112,9 @@ export default function Projects() {
                     setOpen(true);
                 }}
             />
+
             <Separator />
+
             <ProjectCard
                 position="left"
                 title="EgeSiber File and Password Manager"
