@@ -9,8 +9,11 @@ import Footer from "@/components/nav/footer";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-    title: "Mazlum Serbest Portfolio",
-    description: "A website for Mazlum Serbest's portfolio",
+    title: "Mazlum Alp Serbest Portfolio",
+    description: "A website for Mazlum Alp Serbest's portfolio",
+    icons: {
+        icon: "/favicon.ico",
+    },
 };
 
 export default function RootLayout({

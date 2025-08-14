@@ -25,10 +25,10 @@ export default function Home() {
                             src="/images/profile-2.jpg"
                             width={128}
                             height={128}
-                            alt="Mazlum Serbest"
+                            alt="Mazlum Alp Serbest"
                             className="m-auto mb-3 rounded-full shadow border border-zinc-500/40 bg-zinc-100"
                         />
-                        Mazlum Serbest
+                        Mazlum Alp Serbest
                     </CardTitle>
                     <CardDescription className="text-center">
                         Full Stack Developer
@@ -62,11 +62,11 @@ export default function Home() {
                                 asChild
                             >
                                 <Link
-                                    href="https://linkedin.com/in/mazlum-serbest"
+                                    href="https://linkedin.com/in/mazlum-alp-serbest"
                                     target="_blank"
                                 >
                                     <LinkedInLogoIcon className="w-4 h-4 mr-2" />
-                                    linkedin.com/in/mazlum-serbest
+                                    linkedin.com/in/mazlum-alp-serbest
                                 </Link>
                             </Button>
                         </div>
