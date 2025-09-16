@@ -6,6 +6,8 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import {
     ChartConfig,
     ChartContainer,
+    ChartLegend,
+    ChartLegendContent,
     ChartTooltip,
     ChartTooltipContent,
 } from "@/components/ui/chart";
@@ -35,11 +37,11 @@ const chartConfig = {
 
 export default function ChartAreaInteractive() {
     return (
-        <div className="flex-1">
+        <div className="flex-1 p-0 w-full">
             <Card className="pt-0 md:min-w-[600px]">
                 <CardHeader className="flex items-center gap-2 space-y-0 border-b py-5 sm:flex-row">
                     <div className="grid flex-1 gap-1">
-                        <CardTitle>Kedilerin Kiloları</CardTitle>
+                        <CardTitle>Kedilerin Kiloları (KG)</CardTitle>
                     </div>
                 </CardHeader>
                 <CardContent className="px-2 pt-4 sm:px-6 sm:pt-6">
@@ -64,6 +66,7 @@ export default function ChartAreaInteractive() {
                                 tickFormatter={(value) => {
                                   const date = new Date(value)
                                   return date.toLocaleDateString("tr-TR", {
+                                    year: "numeric",
                                     month: "short",
                                     day: "numeric",
                                   })
@@ -87,6 +90,7 @@ export default function ChartAreaInteractive() {
                             />
                             <Line
                                 dataKey="suzi"
+                                unit="kg"
                                 type="monotone"
                                 stroke="var(--color-suzi)"
                                 strokeWidth={2}
@@ -94,11 +98,13 @@ export default function ChartAreaInteractive() {
                             />
                             <Line
                                 dataKey="luka"
+                                unit="kg"
                                 type="monotone"
                                 stroke="var(--color-luka)"
                                 strokeWidth={2}
                                 dot={false}
                             />
+                            <ChartLegend content={<ChartLegendContent />} />
                         </LineChart>
                     </ChartContainer>
                 </CardContent>
