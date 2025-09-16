@@ -1,40 +1,31 @@
 "use client";
 import * as React from "react";
-import { Area, AreaChart, CartesianGrid, XAxis, YAxis } from "recharts";
+import { CartesianGrid, Line, LineChart, XAxis } from "recharts";
 
-import {
-    Card,
-    CardContent,
-    CardHeader,
-    CardTitle,
-} from "@/components/ui/card";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import {
     ChartConfig,
     ChartContainer,
-    ChartLegend,
-    ChartLegendContent,
     ChartTooltip,
     ChartTooltipContent,
 } from "@/components/ui/chart";
 
 const chartData = [
+    { date: "2024-01-15", suzi: 0, luka: 0 },
+    { date: "2024-11-23", suzi: 3, luka: 0 },
     { date: "2025-05-28", suzi: 4.2, luka: 4.4 },
     { date: "2025-07-25", suzi: 4.7, luka: 5.4 },
     { date: "2025-07-30", suzi: 4.7, luka: 5.4 },
-    { date: "2025-08-10", suzi: 4.90, luka: 5.70 },
-    { date: "2025-08-16", suzi: 4.75, luka: 5.60 },
-    { date: "2025-08-25", suzi: 4.90, luka: 6.05 },
-    { date: "2025-09-16", suzi: 4.90, luka: 6.55 },
+    { date: "2025-08-10", suzi: 4.9, luka: 5.7 },
+    { date: "2025-08-16", suzi: 4.75, luka: 5.6 },
+    { date: "2025-08-25", suzi: 4.9, luka: 6.05 },
+    { date: "2025-09-16", suzi: 4.9, luka: 6.55 },
 ];
 
 const chartConfig = {
-    kilograms: {
-        label: "kg",
-    },
     suzi: {
         label: "Suzi",
         color: "#fb64b6",
-
     },
     luka: {
         label: "Luka",
@@ -56,58 +47,26 @@ export default function ChartAreaInteractive() {
                         config={chartConfig}
                         className="aspect-auto h-[400px] w-full"
                     >
-                        <AreaChart data={chartData}>
-                            <defs>
-                                <linearGradient
-                                    id="fillSuzi"
-                                    x1="0"
-                                    y1="0"
-                                    x2="0"
-                                    y2="1"
-                                >
-                                    <stop
-                                        offset="5%"
-                                        stopColor="var(--color-suzi)"
-                                        stopOpacity={0.8}
-                                    />
-                                    <stop
-                                        offset="95%"
-                                        stopColor="var(--color-suzi)"
-                                        stopOpacity={0.1}
-                                    />
-                                </linearGradient>
-                                <linearGradient
-                                    id="fillLuka"
-                                    x1="0"
-                                    y1="0"
-                                    x2="0"
-                                    y2="1"
-                                >
-                                    <stop
-                                        offset="5%"
-                                        stopColor="var(--color-luka)"
-                                        stopOpacity={0.8}
-                                    />
-                                    <stop
-                                        offset="95%"
-                                        stopColor="var(--color-luka)"
-                                        stopOpacity={0.1}
-                                    />
-                                </linearGradient>
-                            </defs>
+                        <LineChart
+                            accessibilityLayer
+                            data={chartData}
+                            margin={{
+                                left: 12,
+                                right: 12,
+                            }}
+                        >
                             <CartesianGrid vertical={false} />
                             <XAxis
                                 dataKey="date"
                                 tickLine={false}
                                 axisLine={false}
                                 tickMargin={8}
-                                minTickGap={32}
                                 tickFormatter={(value) => {
-                                    const date = new Date(value);
-                                    return date.toLocaleDateString("tr-TR", {
-                                        month: "short",
-                                        day: "numeric",
-                                    });
+                                  const date = new Date(value)
+                                  return date.toLocaleDateString("tr-TR", {
+                                    month: "short",
+                                    day: "numeric",
+                                  })
                                 }}
                             />
                             <ChartTooltip
@@ -126,20 +85,21 @@ export default function ChartAreaInteractive() {
                                     />
                                 }
                             />
-                            <Area
+                            <Line
                                 dataKey="suzi"
-                                fill="url(#fillSuzi)"
+                                type="monotone"
                                 stroke="var(--color-suzi)"
-                                stackId="a"
+                                strokeWidth={2}
+                                dot={false}
                             />
-                            <Area
+                            <Line
                                 dataKey="luka"
-                                fill="url(#fillLuka)"
+                                type="monotone"
                                 stroke="var(--color-luka)"
-                                stackId="a"
+                                strokeWidth={2}
+                                dot={false}
                             />
-                            <ChartLegend content={<ChartLegendContent />} />
-                        </AreaChart>
+                        </LineChart>
                     </ChartContainer>
                 </CardContent>
             </Card>
