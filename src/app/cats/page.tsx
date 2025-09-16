@@ -1,6 +1,6 @@
 "use client";
 import * as React from "react";
-import { CartesianGrid, Line, LineChart, XAxis } from "recharts";
+import { CartesianGrid, Line, LineChart, XAxis, YAxis } from "recharts";
 
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import {
@@ -44,10 +44,10 @@ export default function ChartAreaInteractive() {
                         <CardTitle>Kedilerin Kiloları (KG)</CardTitle>
                     </div>
                 </CardHeader>
-                <CardContent className="px-2 pt-4 sm:px-6 sm:pt-6">
+                <CardContent className="px-0 pt-4 sm:px-2 sm:pt-6">
                     <ChartContainer
                         config={chartConfig}
-                        className="aspect-auto h-[400px] w-full"
+                        className="aspect-auto h-[400px] w-full -ml-4"
                     >
                         <LineChart
                             accessibilityLayer
@@ -71,6 +71,12 @@ export default function ChartAreaInteractive() {
                                     day: "numeric",
                                   })
                                 }}
+                            />
+                            <YAxis
+                                unit="kg"
+                                tickLine={false}
+                                axisLine={false}
+                                tickMargin={8}
                             />
                             <ChartTooltip
                                 cursor={false}
