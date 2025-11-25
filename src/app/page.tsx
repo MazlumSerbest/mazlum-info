@@ -22,7 +22,7 @@ export default function Home() {
                 <CardHeader className="place-items-center">
                     <CardTitle className="text-xl text-center text-zinc-700">
                         <Image
-                            src="/images/profile-2.jpg"
+                            src="/images/profile-3.jpg"
                             width={128}
                             height={128}
                             alt="Mazlum Alp Serbest"
